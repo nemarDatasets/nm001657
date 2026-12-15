@@ -1,0 +1,22 @@
+{
+  "SamplingFrequency": 2000,
+  "PowerLineFrequency": "n/a",
+  "EEGReference": "tip of nose",
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 153.64,
+  "EEGChannelCount": 63,
+  "EOGChannelCount": 2,
+  "EMGChannelCount": 2,
+  "ECGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "TaskName": "Physiotherapist-assisted wrist movement",
+  "RecordingType": "continuous",
+  "Manufacturer": "Compumedics Neuroscan",
+  "ManufacturersModelName": "Synamp RT",
+  "HardwareFilters": {
+    "Lowpass": {
+      "CutoffFrequency": 500
+    }
+  }
+}

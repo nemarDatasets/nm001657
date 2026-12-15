@@ -1,0 +1,33 @@
+{
+  "Name": "Physiotherapist-Assisted Wrist Movement Protocol for EEG-Based Corticokinematic Coherence Assessment",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "derivative",
+  "Version": "1.0.0",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Fanni Kovács",
+    "Adél Ernhaft",
+    "Gábor Fazekas",
+    "János Horváth"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.6084/m9.figshare.29589566.v1",
+      "URL": "https://doi.org/10.6084/m9.figshare.29589566.v1",
+      "Version": "1"
+    }
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "NEMAR archive conversion",
+      "Version": "1.0.0",
+      "Description": "Conversion of source arrays to BrainVision; no additional filtering, rereferencing, or resampling."
+    }
+  ],
+  "EthicsApprovals": [
+    "The experiment was conducted in accordance with the Declaration of Helsinki and the protocol was approved by the Scientific and Research Ethics Committee of the Medical Research Council (Hungary; approval number: IV/2976-1/2021/EKU)."
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1038/s41598-025-17330-5"
+  ]
+}

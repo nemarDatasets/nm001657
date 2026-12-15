@@ -1,0 +1,34 @@
+{
+  "qc_passed": true,
+  "generated_at": "2026-12-15T02:37:16+00:00",
+  "dataset_title": "Physiotherapist-Assisted Wrist Movement Protocol for EEG-Based Corticokinematic Coherence Assessment",
+  "modality": "eeg",
+  "tier": "light",
+  "n_subjects": 32,
+  "n_recordings": 128,
+  "n_recordings_discovered": 128,
+  "recording_hours": 6.401311,
+  "sampling_frequencies_hz": [
+    2000.0
+  ],
+  "channel_counts": {
+    "min": 67,
+    "max": 68,
+    "median": 68.0,
+    "unique": [
+      67,
+      68
+    ]
+  },
+  "bad_channel_fraction": 0.0,
+  "corrupt_recordings": 0,
+  "all_nan_recordings": 0,
+  "all_flatline_recordings": 0,
+  "failures": [],
+  "neuralreport_verdict": {
+    "verdict": "no_signal_check",
+    "verdict_reasons": [],
+    "effective_query": "subject_index < 3"
+  },
+  "scope": "Header/load checks cover all 128 recordings. NeuralReport light task-analysis subset is the first three participants. No task-linked signal check was possible; unknown physical units are not interpreted as calibrated voltages."
+}
