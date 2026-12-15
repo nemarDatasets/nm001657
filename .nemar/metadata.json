@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Physiotherapist-Assisted Wrist Movement Protocol for EEG-Based Corticokinematic Coherence Assessment",
+  "description": "Continuous EEG recordings with EOG and EMG channels from 32 participants during physiotherapist-assisted passive wrist movement, collected to assess corticokinematic coherence. The derivative release contains 128 BrainVision recordings (left and right hand, two blocks each) converted from the original figshare deposit at 2000 Hz. Acceleration signals and movement events are omitted.",
+  "methods_description": "EEG was acquired at 2000 Hz with a 500 Hz online lowpass filter and a nose-tip reference, using 61 EEG electrodes (O1 and O2 added for the first three participants), plus EOG and EMG channels. Participants received passive wrist movement assisted by a physiotherapist, with two blocks per hand. Source float arrays were converted to BrainVision format without additional filtering, resampling or rereferencing.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "derivative",
   "authors": {
     "Fanni Kovács": {
       "orcid": "0009-0005-1119-2911"
@@ -13,6 +18,30 @@
       "orcid": "0000-0003-0147-4518"
     }
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "corticokinematic coherence"
+    },
+    {
+      "term": "wrist movement"
+    },
+    {
+      "term": "Electromyography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
+    },
+    {
+      "term": "Electrooculography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004585"
+    },
+    {
+      "term": "passive movement"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.6084/m9.figshare.29589566.v1",
@@ -35,14 +64,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Physiotherapist-Assisted Wrist Movement Protocol for EEG-Based Corticokinematic Coherence Assessment",
-  "license": "CC-BY-4.0",
-  "dataset_type": "derivative",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "11.66 GB (129 files)"
   ],
@@ -53,31 +79,8 @@
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "description": "Continuous EEG with concurrent EOG and EMG recordings from 32 participants undergoing physiotherapist-assisted passive wrist movement, designed for assessing corticokinematic coherence. The derivative release contains 128 BrainVision recordings (left and right hand, two blocks each) converted from the original figshare deposit at 2000 Hz, without additional filtering, resampling or rereferencing. Acceleration signals and movement events are omitted.",
-  "methods_description": "EEG was acquired at 2000 Hz with a 500 Hz online lowpass filter and a nose-tip reference, using 61-63 EEG electrodes plus EOG and EMG channels. Participants received passive wrist movements applied by a physiotherapist for the left and right hand in two blocks each. Source float arrays were converted to BrainVision format with channel names preserved from the original headers.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "corticokinematic coherence"
-    },
-    {
-      "term": "wrist movement"
-    },
-    {
-      "term": "passive movement"
-    },
-    {
-      "term": "EMG"
-    },
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
-    }
-  ],
-  "source_hash": "44bb4c5dbc83d883e1a89b448b6e21f3e8d81d138fe02d0727e0635d09db7eba"
+  "source_hash": "1d46db8ff7eb841394534dd1239420d23b649b0f5dcdad572b0595d3881bc444"
 }
